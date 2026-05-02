@@ -1,0 +1,26 @@
+{
+  "name": "ts_web_scrapper_v2",
+  "version": "1.0.0",
+  "description": "a web scrapper built with typescript and playwright coppied version",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "tsc"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@crawlee/playwright": "^3.16.0",
+    "playwright": "^1.59.1",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "ts-node": "^10.9.2",
+    "typescript": "^6.0.3"
+  },
+  "bin": {
+    "ts_web_scraper_v2": "dist/index.js"
+  }
+}
